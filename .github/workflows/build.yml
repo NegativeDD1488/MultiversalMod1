@@ -1,4 +1,4 @@
-name: Build Sans Abilities
+name: Build Sans Mod
 
 on:
   push:
@@ -18,9 +18,6 @@ jobs:
         with:
           java-version: '21'
           distribution: 'temurin'
-
-      - name: Setup Gradle
-        uses: gradle/actions/setup-gradle@v4
 
       - name: Build Mod
         run: gradle build
